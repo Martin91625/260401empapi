@@ -1,0 +1,27 @@
+{
+  "employees": [
+    {
+      "name": "Fity Mátyás",
+      "city": "Budaörs",
+      "salary": "100",
+      "id": "nivJa2xYKNQ"
+    },
+    {
+      "name": "Vég Béla",
+      "city": "Budakalász",
+      "salary": "101",
+      "id": "MW4dZ4qWSn8"
+    }
+  ],
+  "positions": [
+    {
+      "name": "fejlesztő",
+      "id": "NC2CplU0vLY"
+    },
+    {
+      "name": "tesztelő",
+      "id": "hngqaKspdUw"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
